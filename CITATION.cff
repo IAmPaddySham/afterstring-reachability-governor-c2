@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Reachability Cycle 2: Closed as a Stop Inside G4, With No Counted Run of the Sealed Cases. Release is also Love →∞❤️"
+type: software
+authors:
+  - family-names: Sham
+    given-names: Paddy
+version: 1.0.0
+date-released: "2026-12-01"
+repository-code: "https://github.com/IAmPaddySham/afterstring-reachability-governor-c2"
+license: CC-BY-4.0
+abstract: >-
+  Paddy Sham closed Reachability cycle 2 on 1 December 2026 as a stop inside G4.
+  G4 was started on 18 November 2026 and was not passed. There was no counted
+  run of the sealed cases, and this was not a test of the Governor. There is no
+  PASS, PARTIAL, FAIL or NOT COUNTED label. On 19 November an id-order test
+  method was recorded as its own counted run. That was a run of that method, not
+  of the cycle's cases. Independence is unmet, disclosed as in cycle 1. No code,
+  sealed cases, keys or results are included. Writing and records are CC BY 4.0
+  (see NOTICE).
+keywords:
+  - reachability
+  - runtime governor
+  - fail-closed
+  - preregistration
+  - evaluation design
